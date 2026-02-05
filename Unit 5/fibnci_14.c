@@ -1,0 +1,21 @@
+// Fibonaci Series
+#include <stdio.h>
+
+int main() {
+    int n, i;
+    int first = 0, second = 1, next;
+
+    printf("How many terms? ");
+    scanf("%d", &n);
+
+    printf("Sequence: ");
+
+    for (i = 1; i <= n; i++) {
+        printf("%d ", first);
+        next = first + second;
+        first = second;
+        second = next;
+    }
+
+    return 0;
+}
